@@ -1,0 +1,13 @@
+.env
+career_agent.db
+__pycache__/
+*.pyc
+output/
+.venv/
+venv/
+.DS_Store
+
+# Private candidate data - keep local only
+/data/profile.json
+/data/candidate_dna.json
+/data/cv_master.txt

@@ -1,0 +1,36 @@
+{
+  "name": "Your Name",
+  "email": "your.email@example.com",
+  "location": "City, Country",
+  "relocation": true,
+  "target_roles": [
+    "Mechanical Engineer",
+    "Maintenance Engineer",
+    "Production Engineer"
+  ],
+  "avoid_roles": [
+    "Sales",
+    "Marketing",
+    "Software Engineer"
+  ],
+  "target_countries": [
+    "Germany",
+    "Austria",
+    "Switzerland"
+  ],
+  "salary_min_by_country": {
+    "Germany": 65000,
+    "Austria": 60000,
+    "Switzerland": 95000
+  },
+  "skills": [
+    "Mechanical Engineering",
+    "CAD",
+    "Maintenance",
+    "Manufacturing"
+  ],
+  "languages": {
+    "English": "Fluent"
+  },
+  "career_direction": "Describe the career direction the assistant should optimize for."
+}

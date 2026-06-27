@@ -1,0 +1,42 @@
+{
+  "preferred_roles": [
+    "Maintenance Engineer",
+    "Production Engineer",
+    "Mechanical Design Engineer"
+  ],
+  "avoid_roles": [
+    "Software Engineer",
+    "Sales",
+    "Marketing"
+  ],
+  "preferred_industries": [
+    "Manufacturing",
+    "Energy",
+    "Automotive"
+  ],
+  "skills": [
+    "Mechanical Engineering",
+    "CAD",
+    "Maintenance"
+  ],
+  "target_countries": [
+    "Germany",
+    "Austria",
+    "Switzerland"
+  ],
+  "salary_min_by_country": {
+    "Germany": 65000,
+    "Austria": 60000,
+    "Switzerland": 95000
+  },
+  "mobility": {
+    "relocation": true,
+    "onsite": true,
+    "hybrid": true,
+    "remote": false
+  },
+  "language_profile": {
+    "English": "Fluent"
+  },
+  "career_goal": "Describe your target career direction."
+}
