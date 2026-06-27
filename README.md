@@ -4,6 +4,10 @@ Engineering Career Agent is a personal AI-assisted job search tool focused on me
 
 It collects jobs from multiple sources, filters them with a rule engine, scores relevant opportunities with an LLM recruiter, stores results in SQLite, and provides a Streamlit dashboard to review jobs, track status, save expected salary, and generate tailored CVs.
 
+## Screenshot
+
+![Engineering Career Agent Dashboard](assets/dashboard.png)
+
 ## Current status
 
 This is a working personal MVP. It is designed to be useful first and polished second.
